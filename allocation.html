@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allocate Subjects</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="navbar">
+        <h1 class="logo">Subject Allocation</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="allocation.html">Allocation</a>
+            <a href="faculty.html">Faculty</a>
+        </nav>
+    </header>
+
+    <section class="box">
+        <h2>Allocate Subject to Faculty</h2>
+
+        <form id="allocationForm">
+
+            <label>Faculty Name</label>
+            <select id="faculty">
+                <option></option>
+                <option>Ms. R. Renugadevi </option>
+                <option>Ms. S. Karkuzhali </option>
+                <option>Ms. Malini Anand Raj</option>
+            </select>
+
+            <label>Subject Name</label>
+            <select id="subject">
+                <option></option>
+                <option>Data Structures</option>
+                <option>Operating System</option>
+                <option>Computer Networks</option>
+                <option>Artificial Intelligence</option>
+            </select>
+
+            <label>Semester</label>
+            <select id="semester">
+                <option></option>
+                <option>Sem 1</option>
+                <option>Sem 2</option>
+                <option>Sem 3</option>
+                <option>Sem 4</option>
+            </select>
+
+            <button type="submit" class="btn">Allocate</button>
+        </form>
+
+        <h3>Allocated Subjects</h3>
+        <table id="resultTable">
+            <thead>
+                <tr>
+                    <th>Faculty</th>
+                    <th>Subject</th>
+                    <th>Semester</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+    </section>
+
+    <footer>
+        <p>© 2025 Subject Allocation Portal</p>
+    </footer>
+</body>
+</html>
